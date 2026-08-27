@@ -1,0 +1,15 @@
+nirvana-restaurant-management-website
+
+│── README.md
+│
+├── screenshots
+│      ├── homepage.png
+│      ├── menu.png
+│      ├── reservation.png
+│      └── gallery.png
+│
+├── css
+│── js
+│── images
+│── database
+│── src
